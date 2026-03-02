@@ -1,3 +1,4 @@
+#bank loan creteria 
 age = int(input("enter your age: "))
 if age <=18:
     print("not eligible for loan")
@@ -14,3 +15,4 @@ elif age >=31 and age<=40:
     elif salary >=51000:
         print("your eligible for loan of 60 percent based on your salary")
     
+
